@@ -18,9 +18,8 @@ Selecting a suitable maintenance provider is important for building owners and f
 Karsar Elevators & Escalators LLC provides elevator-related services for residential and commercial properties across the UAE. Proper maintenance planning and professional technical support can help maintain dependable elevator performance.
 Conclusion
 Investing in Elevator Maintenance Services in Fujairah helps building owners focus on elevator safety, equipment reliability, and smooth daily operations. Regular inspections and timely repairs are important for maintaining elevator performance and reducing avoidable interruptions.
+
 **Contact Karsar Elevators & Escalators LLC**
-Website:[ https://karsarelevators.com/](https://karsarelevators.com/)
-
-Phone: +971 55 946 0194
-
-Email: [karsarliftsescalator@gmail.coms](mailto:karsarliftsescalators@gmail.com)
+* Website:[ https://karsarelevators.com/](https://karsarelevators.com/)
+* Phone: +971 55 946 0194
+* Email: [karsarliftsescalator@gmail.coms](mailto:karsarliftsescalators@gmail.com)
